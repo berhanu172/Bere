@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="am">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>የምዝገባ ቅጽ | EOTC Registration</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>የኢትዮጵያ ኦርቶዶክስ ተዋህዶ ቤተክርስቲያን</h1>
+      <h2>Membership Registration</h2>
+    </header>
+
+    <form id="regForm" novalidate>
+      <div class="field">
+        <label for="fullName">ሙሉ ስም / Full Name</label>
+        <input type="text" id="fullName" name="fullName" required>
+        <span class="error" id="fullNameError"></span>
+      </div>
+
+      <div class="field">
+        <label for="baptismalName">ክርስትና ስም / Baptismal Name</label>
+        <input type="text" id="baptismalName" name="baptismalName">
+      </div>
+
+      <div class="field">
+        <label for="dob">የልደት ቀን / Date of Birth</label>
+        <input type="date" id="dob" name="dob" required>
+        <span class="error" id="dobError"></span>
+      </div>
+
+      <div class="field">
+        <label for="parish">ደብር / Parish</label>
+        <input type="text" id="parish" name="parish" required>
+        <span class="error" id="parishError"></span>
+      </div>
+
+      <div class="field">
+        <label for="phone">ስልክ / Phone</label>
+        <input type="tel" id="phone" name="phone" placeholder="09xxxxxxxx" required>
+        <span class="error" id="phoneError"></span>
+      </div>
+
+      <div class="field">
+        <label for="email">ኢሜይል / Email</label>
+        <input type="email" id="email" name="email">
+      </div>
+
+      <div class="field">
+        <label for="gender">ጾታ / Gender</label>
+        <select id="gender" name="gender" required>
+          <option value="">--</option>
+          <option value="male">ወንድ / Male</option>
+          <option value="female">ሴት / Female</option>
+        </select>
+      </div>
+
+      <button type="submit">መዝግብ / Register</button>
+      <p id="successMsg" class="success" hidden>✅ ምዝገባዎ ተሳክቷል! Registration successful!</p>
+    </form>
+  </div>
+
+<script src="script.js"></script>
+</body>
+</html>
